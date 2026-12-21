@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="C:\work\开源项目\FlaskLearn" />
+              <option name="provider" value="claude" />
+              <option name="cwd" value="C:\work\开源项目\FlaskLearn" />
+              <option name="model" value="claude-sonnet-5" />
+              <option name="permissionMode" value="acceptEdits" />
+              <option name="claudeSupplierId" value="__session_supplier_unavailable__" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="c90f8163-424c-4c01-a1c8-e182d1b856c4" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
